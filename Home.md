@@ -138,3 +138,20 @@
 4. Hash dibutuhkan untyj menjaga data integrity, sehingga tidak tiap snapshot yang sudah kita lakukan tidak bisa diubah, hal ini karena akan secara otomatis merusak hash yang sudah dibuat.
 5. Contoh hash Git :12321832jkj41k0dda9sd2n198821fdafao
 
+# Diagram Snapshot(gambar)
+
+# Perhitungan Hash
+* Perhitungan has dilakukan tidak hanya dari perubahan file,
+* Namun juga dari parent, author dan message.
+* Artinya perubahan yang terjadi pada snapshot sebelumnya, maka akan menimbulkan efek bereantai, karena semua has selanjutnya akan berubah.
+* Oleh karena itu, hal tersebut tidak bisa dilakukan di Git.
+
+# HEAD
+* HEAD meruapakan pointer menuju hash yang paling akhir.
+* Karena kadang sangat menyulistkan jika harus menuliskan has value, jika kita akan menuju ke has paling baru, kita bisa gunakan kata HEAD.
+
+# Diagram HEAD (Gambar)
+
+#
+
+
