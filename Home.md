@@ -210,3 +210,45 @@
 * Perintah gi resore hanya bisa dilakukan untuk membatalkan perubagan yang terjadi di Working Directory
 * Artinya jika perubahan terlanjut kita masukkan ke Staging Index, maka untuk membatalkannya tidak bisa kita lakuukan secara langsung dari Staging Index
 * Kita perlu mengembalikan posisi dari Staging Index ke Working Directory terlebih dahulu, caranya kita bisa gunakan perintah : **git restore --staged namafile**
+
+## B.20. Kode : Git Restore di Staging Index
+
+## B.21. Membatalkan Yang Sudah di Commit
+* Bagaimana jika perubahan yang kita lakukan terlanjut di commit?
+* Tidak ada cara yang bisa kita lakukan jika perubahan sudah terlanjut di commit
+* Yang bisa kita lakukan adalah dengan dua cara, Rollback Commit atau Revert Commit
+* Kedua cara tersebut akan kita bahas di materi sendiri-sendiri.
+
+## B.22. Commit Log
+* Git adalah distributed version control, artinya walaupun kita Repository di local komputer kita, semua riwayat perubahan diisimpan di komputer kita
+* Kekurangannya menjadi makin lama Repository akan semakin besar ukurannya, namun keuntuungannya, kita bisa melihat semua riwayat commit, atau disebut Commit log
+* Untuk melihat Commit Log, kita bisa gunakan perintah : **git log**
+
+## B.23. Kode : Git Log (gambar)
+
+## B.24. Log Sederhana
+* Kadang kita hanya ingin melihat commit log message nya saja atau istilahnya adalah versi sederhananya saja
+* Untuk melakukan itu, kita bisa gunakan perintah : **git log --oneline**
+
+## B.25. Kode : Git Log Oneline (gambar)
+
+## B.26. Graph 
+* Saat nanti kita sudah belajar tentang Git Branching, kadang kita ingin melihat commit log dengan hubungannya dengan commit log sebelumnya
+* Hal ini bisa kita lakukan menggunakan perintah : **git log --oneline --graph**
+
+## B.27. Kode : Git Log Graph (gambar)
+
+## B.28. Kode : Contoh Git Graph Kompleks (gambar)
+
+## B.29. Melihat Detail Commit
+* Kadang kita ingin melihat detail perubahan yang terjadi pada sebuah commit
+* Untuk melakukan itu, kita bisa gunakan perintah : **git show hash**
+
+## B.30. Praktek (gambar)
+
+## B.31. Compare Commit 
+* Git memeliki fitur untuk membandingkan antara commit dengan commit lainnya
+* Namun jangan sampai salah pengertian, membandingkan disini adalah membandingkan snapshot hasil commit, bukan perubahan yang terjadi antara commit
+* Misal pada commit sebelumnya kita pernah menambah file3.txt, namun jika kita bandingkan antara commit pertama dan terakhir (HEAD), hasilnya anyalah perbandingan antara file1 dan file2, tidak ada file3.
+* Hal ini dikarenakan membandingkan commit bukanlah membandingkan perubahan yang pernah terjadi, melainkan membandingkan hasil di commit
+* Untuk membandingkan commit, kita bisa gunakan perintah : **git diff hash1 hash2**
