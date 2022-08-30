@@ -207,4 +207,6 @@
 ## B.18. Praktek (gambar)
 
 ## B.19. Membatalkan dari Staging Index
-* Perintah gi resore hanya
+* Perintah gi resore hanya bisa dilakukan untuk membatalkan perubagan yang terjadi di Working Directory
+* Artinya jika perubahan terlanjut kita masukkan ke Staging Index, maka untuk membatalkannya tidak bisa kita lakuukan secara langsung dari Staging Index
+* Kita perlu mengembalikan posisi dari Staging Index ke Working Directory terlebih dahulu, caranya kita bisa gunakan perintah : **git restore --staged namafile**
