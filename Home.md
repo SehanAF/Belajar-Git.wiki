@@ -66,7 +66,7 @@
 ## A.10. Diagram Distributed Version Control.
 ![Screenshot_2022-08-14-09-04-35-329_com google android youtube](https://user-images.githubusercontent.com/106533701/185744605-32fe6b63-b89e-48f2-a948-dfabadf847f2.jpg)
 
-# A.11. Sejarah Git 
+## A.11. Sejarah Git 
 1. Git muncul dengan latar belakang OpenSource project Linux Kerne.
 2. Tahun 1991-2002, Linux Kernel di develop hanya dengan memanfaatkan patch dan archived files
 3. Tahun 2002, Linux Kernel mulai menggunakan DVCs bernama BitKeeper
@@ -177,4 +177,34 @@
 
 ## B.7. Kode : Melihat Perubahan File (gambar)
 
+## B.8. Praktek (gambar)
 
+## B.9. Menghapus File
+* Untuk file di Repository, kita cukup lakukan delete file nya di folder nya
+* Secara otomatis Git akan menedeteksi file yang hilang
+* Sama seperti menambah dan menghapus, jika ingin simpan secara permanen di Repository, kita harus menambahkan operasi tersebut ke Staging Index, lalu commit ke Repository.
+
+## B.10. Kode : Git Status (gambar)
+
+## B.11. Praktek(gambar)
+
+## B.12. Membatalkan Penambahan File
+* Jika kita menambah file di Working Directory, mlalu misal kita ingin membatalkan perubahannya
+* Caranya cukup sederhana, kita hanya perlu menghapus file tersebut, atau bisa menggunakan perintah : **git clean -f**
+
+## B.13. Praktek (gambar)
+
+## B.14. Membatalkan Perubahan File
+* Jika kita ingin membatalkan perubahan file yang telah kita lakukan, kita bisa menggunakan perintah : **git restore namafile**
+
+## B.15. Kode : Git Restore (gambar)
+
+## B.16. Membatalkan Penghapusan File
+* Penghapusan file sebenarnya sama dengan perubahan file, jadi jika kita ingin membatalkan penghapusan file, kita bisa gunakan perintah yang sama dengan membatalkan perubahan file : **git restore namafile**
+
+## B.17. Kode : Git Restore (gambar)
+
+## B.18. Praktek (gambar)
+
+## B.19. Membatalkan dari Staging Index
+* Perintah gi resore hanya
