@@ -10,31 +10,31 @@
 8. Reset Commit
 9. Dan lain-lain
 
-# Sebelum Ada Version Control System
+# A. Sebelum Ada Version Control System
 1. Saat kita mengerjakan pekerjaan, kita sering sekali melakukan revisi. Misal saja kita membuat dokumen proposal atau skripsi.
 2. Biasanya kita akan simpan dokumen pertama dengan nama document_1, setelah mendapat revisi, kita akan simpan dengan nama document_2, jika masih ada reivisi, kita akan simpan dengan nama document_3, dan seterusnya.
 3. Kenapa kita lakukan hal tersebut? Agar kita bisa menegtahui perubahan yang terjadi antar ervisi document, dan jika sewaktu-waku kita perlu menggunakan revisi yang sebelumnya, kita bisa menggunakannya dengan mudah.
 
-# Version Control System
+## A.1. Version Control System
 1. Version Control adalah sebuah system yang merekam perubahan pada file dari waktu ke waktu, sehingga kita bisa melihat versi sebelumnya jika diinginkan.
 2. Version Control sangat populer dikalangan programmer, karena programmer selalu membuat kode program dalam bentuk kode tulisa. Dengan version control, programmer bisa merekam semua perubahan yang terjadi, sehingga jika terjadi kesalalhan, programmer bisa dengan mudah kembali ke versi sebelumnya.
 3. Tapi tidak hanya untuk file dalam bentuk text, jika misal kita adalah seorang Grapic Designer, kita juga biisa memanfaatkan Version Control untuk merekam perubahan dari file gambar atau layput, sehingga kita tidak perlu membackup tiap perubahan secara manual.
 
-# Tipe Version Control
+## A.2. Tipe Version Control
 1. Secara garis besar, version control dibagi menjadi 3 jenis :
 > Local Version Control,
 > Centralized Version Control, dan
 > Distributed Version Control
 
-# Local Version Control
+## A.3. Local Version Control
 1. Local version control merupakan version control yang berjalan hanya di local komputer.
 2. Pendekatan ini biasa digunakan karena sederhana dan tidak buth server, karena semua riwayat pekerjaan disimpan di local komputer.
 3. Setiap perubahan versi yang terjadi pada file hanya disimpan di local komputer.
 
-## Diagram Local Version Control
+## A.4. Diagram Local Version Control
 ![Screenshot_2022-08-14-09-03-43-735_com google android youtube](https://user-images.githubusercontent.com/106533701/185744711-b6dde4a9-5a85-4458-a9b2-9ecc802c53d2.jpg)
 
-# Centralized Version Control
+# A.5. Centralized Version Control
 1. Masalah yang terjadi pada Local Version Control adalah, jika komputer rusak, maka seluruh data bisa hilang.
 2. Selain itu agak sulit untuk berkolaborasi dengan pengguna lain Centralized Version Control.
 3. Crealized Version Control menyimpan seluruh data revisi di Server.
@@ -43,30 +43,30 @@
 6. Jika Server down, maka seluruh pengguna tidak bisa melakukan perubahan dan mmelihat revisi file.
 7. Contoh Centralized Version Control adalah Subversion.
 
-## Diagram Centralized Version Control
+## A.6. Diagram Centralized Version Control
 ![Screenshot_2022-08-14-09-03-57-411_com google android youtube](https://user-images.githubusercontent.com/106533701/185744694-f1f731fc-802c-4152-832c-bbd71a4897c4.jpg)
 
-# Distributed Version Control
+## A.7. Distributed Version Control
 1. Distributed Version Control adalah alternatif lain dari Centralized Version Control.
 2. Dalam DVCs, client tidak hanya mengambil file versi terakhir, namun seluruh riwayat revisi di copy seluruhnya.
 3. Hal ini menjadikan jika terjadi masalah dengan Server, client masih tetap bekerja, memanipulasi file, sampai melihat riwayat perubahan.
 4. Bahkan dalam DVCs, Server bisa lebih dari satu, karena tiap server isinya sama, full backup data.
 5. Contoh DVCs adalah Git, Mercurial dan lain-lain.
 
-## Diagram Crentralized Version Control
+## A.8. Diagram Crentralized Version Control
 ![Screenshot_2022-08-14-09-04-24-220_com google android youtube](https://user-images.githubusercontent.com/106533701/185744632-183c773b-c17a-4455-879f-63994c338ff9.jpg)
 
-# Distributed Version Control
+# A.9. Distributed Version Control
 1. Distributed Version Control adalah alternatif lain dari Centralized Version Control.
 2. Dalam DVCs, Client tidak hanya mengambil file versi terakhir, namun seluruh riwayat revisi di copy seluruhnya.
 3. Hal ini menjadikan jika terjadi masalah dengan Server, client masih tetap bekerja, memanipulasi file, sampai melihat riwayat perubahan.
 4. Bahkan dalam DVCs, Server bisa lebih dari satu, karena tiap server isinya sama, full backup data.
 5. Control DVCs adalah Git, Mecurial dan lain-lain
 
-## Diagram Distributed Version Control.
+## A.10. Diagram Distributed Version Control.
 ![Screenshot_2022-08-14-09-04-35-329_com google android youtube](https://user-images.githubusercontent.com/106533701/185744605-32fe6b63-b89e-48f2-a948-dfabadf847f2.jpg)
 
-# Sejarah Git 
+# A.11. Sejarah Git 
 1. Git muncul dengan latar belakang OpenSource project Linux Kerne.
 2. Tahun 1991-2002, Linux Kernel di develop hanya dengan memanfaatkan patch dan archived files
 3. Tahun 2002, Linux Kernel mulai menggunakan DVCs bernama BitKeeper
@@ -74,83 +74,83 @@
 5. Git Pertama kali diperkenalkan tahun 2005, semakin kesini Git semakin populer dan sekarang menjadi DVCs yang paling populer di dunia.
 6. Git sangat cepat, ringan dan baik dalam me-manage projext dengan ukuran besar.
 
-# Pengenalan Git
+# B.1. Pengenalan Git
 1. Jadi, Git adalah salah satu DVCs yang ada.
 2. Git tidak membutuhkan server untuk melakukan perubahan atau melihat riwayat revisi, hal ini dikarenakan dalam Git, semua riwayat project akan selalu di duplikat, baik itu di server ataupun di local komputer.
 3. Artinya sebenarnya Git juga bisa digunakan sebagai Local Version Control.
 4. Setiap perubahan yang terjadi di Git akan selalu dibuat signature (tanda) nya menggunakan algoritma hashing SHA-1. Hal ini menjadikan perubahan sekecil apapun pasti bisa dideteksi oleh git.
 5. Semua hal yang terjadi di git secara otomatis akan di catat, hal ini menjadikan perubahan apapun di Git, pasti selalu bisa dikembalikan ke versi sebelumnya.
 
-# Memastikan Git Berjalan
+# B.2. Memastikan Git Berjalan
 1. Git merupakan aplikasi berbasis terminal/command line, oleh karena itu, untuk menggunakan Git, kita perlu membuat terminal/command line.
 2. Untuk mengecek versi Git yang terinstall di local komputer kita, kita bisa gunakan perintah: git --version
 
-# Repository
+# B.3. Repository
 1. Repository merupakan sebutan project di Git.
 2. Kita bisa membuat folder kosong atau folder yang sudah berisi file, lalu membuatnya sebagai Git Repository.
 3. Atau kita bisa melakukan clone Git Repository yang sudah ada dari Server Git.
 
-## Kode : Git Init (Gambar)
+## B.4. Kode : Git Init (Gambar)
 ![Screenshot_2022-08-14-09-06-26-370_com google android youtube](https://user-images.githubusercontent.com/106533701/185744460-bd812f50-ae67-40f9-98bc-4b132595f85c.jpg)
 
-## Praktek (gambar)
+## B.5. Praktek (gambar)
 ![Screenshot_2022-08-14-09-06-40-767_com google android youtube](https://user-images.githubusercontent.com/106533701/185744470-cf052906-c4db-4a75-9e10-d76b010cbf94.jpg)
 
-## Kode : Git Status (Gambar)
+## B.6. Kode : Git Status (Gambar)
 ![Screenshot_2022-08-14-09-06-45-850_com google android youtube](https://user-images.githubusercontent.com/106533701/185744487-638d633f-97fc-4a39-a64f-2a95a9eb04b8.jpg)
 
-## Praktek (gambar)
+## B.7. Praktek (gambar)
 ![Screenshot_2022-08-14-09-07-07-745_com google android youtube](https://user-images.githubusercontent.com/106533701/185744513-20aaa536-7405-4976-b9d7-fa8a291f662e.jpg)
 
-# The Three States
+# B.8. The Three States
 1. Harap diperhatikan, ini adalah hal utama yang wjib dimengerti di Git agar selanjutannya bisa mengerti dengan baik.
 2. Git memiliki tiga state terhadap file kita: modified, staged, dan committed.
 3. Modified artinya kita mengubah(menambah, mengedit, menghapus) file, namun belum disimpan secara permanen ke repository.
 4. Staged artinya kita menandai modifikasi yang kita lakukan terhadap file akan disimpan secara permanen ke repository.
 5. Committed artinya data sudah aman disimpan di repository.
 
-# Three Selection
+# B.9. Three Selection
 1. Tiga state sebelumnya di dalam Git dilakukan di section yang berbeda-beda, yaitu Working Directory, Staging Area dan Repository.
 2. Saat kita melakukan modifikasi file, itu dilakukan di working directory.
 3. Staging Area merupakan section dimana file sudah disiapkan untuk disimpan secara permanen, di Staging Area semua informasi perubahan file akan disimpan.
 4. Repository merupakan tempat dimana semua file dan database riwayat  versi file disimpan.
 
-## Diagram Three Tree (Gambar)
+## B.10. Diagram Three Tree (Gambar)
 ![Screenshot_2022-08-14-13-14-22-698_com google android youtube](https://user-images.githubusercontent.com/106533701/185744743-98bddd91-c99a-45f5-9db7-4f92d0a6be62.jpg)
 
-# Workflow
+# B.11. Workflow
 1. Sekarang kita sudah tahu tentang arsitektur Three Tree, sekarang pertanyaannya, bagaimana alur kerja menggunakan Git.
 2. Secara sederhaa, setiap perubahan akan kita lakukan di working directory.
 3. Jikka ada yang mau kita siapkan untuk disimpan secara permanen, kita akan bawa perubahan tersebut ke staging index.
 4. Selanjutnya, kita bisa melakukan penyimpanan versi baru secara permanen ke repository.
 
-# Snapshot
+# B.12. Snapshot
 1. Pada materi sebelumnya kita selalu menyebutkan versi pada perubahan file.
 2. Sebenarnya perubahan yang dilakukan bisa jadi dilakukan secara bersaman untuk beberapa file, hal ini berarti sebenarnya tidak ada yang namanya versi file, hal ini berarti sebenarnya tidak ada yang namanya versi file.
 3. Semua perubahan yang terjadi akan diremakn, dan kita sebut namanya adalah snapshot.
 4. Snapshot berisikan semua perubahan yang terjadi disemua file yang kita commit.
 5. Setiap snapshot akan menghasilkan has.
 
-# Hash
+# B.13. Hash
 1. Setiap snapshot yang kita lakukan, semua akan menghasilkan hash sebagai identitas snapshot nya.
 2. Has meruapakan checksum untuk menghitung perubahan yang terjadi.
 3. Giti menggunakan algoritma SHA-1 untuk menghitung hash.
 4. Hash dibutuhkan untyj menjaga data integrity, sehingga tidak tiap snapshot yang sudah kita lakukan tidak bisa diubah, hal ini karena akan secara otomatis merusak hash yang sudah dibuat.
 5. Contoh hash Git :12321832jkj41k0dda9sd2n198821fdafao
 
-# Diagram Snapshot(gambar)
+# B.14. Diagram Snapshot(gambar)
 
-# Perhitungan Hash
+# B.15. Perhitungan Hash
 * Perhitungan has dilakukan tidak hanya dari perubahan file,
 * Namun juga dari parent, author dan message.
 * Artinya perubahan yang terjadi pada snapshot sebelumnya, maka akan menimbulkan efek bereantai, karena semua has selanjutnya akan berubah.
 * Oleh karena itu, hal tersebut tidak bisa dilakukan di Git.
 
-# HEAD
+# B.16. HEAD
 * HEAD meruapakan pointer menuju hash yang paling akhir.
 * Karena kadang sangat menyulistkan jika harus menuliskan has value, jika kita akan menuju ke has paling baru, kita bisa gunakan kata HEAD.
 
-# Diagram HEAD (Gambar)
+# B.17. Diagram HEAD (Gambar)
 
 #
 
