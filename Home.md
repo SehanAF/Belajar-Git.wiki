@@ -10,7 +10,7 @@
 8. Reset Commit
 9. Dan lain-lain
 
-# A. Sebelum Ada Version Control System
+# A. Sebelum Ada Version Control System (Materi Teori)
 1. Saat kita mengerjakan pekerjaan, kita sering sekali melakukan revisi. Misal saja kita membuat dokumen proposal atau skripsi.
 2. Biasanya kita akan simpan dokumen pertama dengan nama document_1, setelah mendapat revisi, kita akan simpan dengan nama document_2, jika masih ada reivisi, kita akan simpan dengan nama document_3, dan seterusnya.
 3. Kenapa kita lakukan hal tersebut? Agar kita bisa menegtahui perubahan yang terjadi antar ervisi document, dan jika sewaktu-waku kita perlu menggunakan revisi yang sebelumnya, kita bisa menggunakannya dengan mudah.
@@ -152,7 +152,7 @@
 
 ## A.28. Diagram HEAD (Gambar)
 
-# B. Menambah File
+# B. Menambah File (Materi Praktek)
 * Untuk menambah file baru ke Repository, kita cukup tambahkan file nya saja
 * Secara otomatis file yang kita tamabahkan awalanya akan berada di working directory
 * Secara defaul saat menambah file baru, file tersebut tidak akan di track perubahannya
