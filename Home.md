@@ -270,7 +270,7 @@
 
 ## B.37. Kode : Git Status di Staging Index
 
-## b.38. Reset Commit 
+## B.38. Reset Commit 
 * Sebelumnya kita sudah tahu membatalkan perubahan, namun bagaimana jikka ternyata perubahan sudah terlanjut kita commit ke Repository??
 * Untuk hal seperti itu, kita bisa melakukan reset commiit
 * Reset commit merupakan mekanisme dimana kita menggeser HEAD pointer ke posisi commit yang kita mau, artinya commit selanjutnya akan dilakukan pada posisi HEAD baru
