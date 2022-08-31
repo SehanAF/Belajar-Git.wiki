@@ -252,3 +252,22 @@
 * Misal pada commit sebelumnya kita pernah menambah file3.txt, namun jika kita bandingkan antara commit pertama dan terakhir (HEAD), hasilnya anyalah perbandingan antara file1 dan file2, tidak ada file3.
 * Hal ini dikarenakan membandingkan commit bukanlah membandingkan perubahan yang pernah terjadi, melainkan membandingkan hasil di commit
 * Untuk membandingkan commit, kita bisa gunakan perintah : **git diff hash1 hash2**
+
+## B.32. Kode : Git Diff (gambar)
+
+## B.33. Difftool
+* Sebelumnya kita udah melakukan pengaturan menggunakan Visual Studio Code untuk melihat diff
+* Jika kita ingin menggunakan visual studio code untuk melihat perbedaan antar commit, kita bisa gunakan perintah : **git difftool hash1 hash2**
+
+## B.34. Difftool Visual Studio Code (gambar)
+
+## B.35. Rename File 
+* Hal ini yang paling menarik di Git adalah, Git bisa mendeteksi rename file
+* Secara sederhana sebenarnya rename file merupakan operasi gabungan antara hapus file, lalu menambah file baru dengan isi yang sama
+* Namun Git bisa otomatis mendeteksi jika terjadi perubahan nama file, karena isi file sebagian besar masih sama.
+
+## B.36. Kode : Git Status (gambar)
+
+## B.37. Kode : Git Status di Staging Index
+
+## 
