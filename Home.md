@@ -276,3 +276,93 @@
 * Reset commit merupakan mekanisme dimana kita menggeser HEAD pointer ke posisi commit yang kita mau, artinya commit selanjutnya akan dilakukan pada posisi HEAD baru
 * Untuk melakukan reset commit, kita bisa gunakan perintah : **git reset <mode> hash**
 * Ada beberapa mode pengaturan melakukan reset commit
+
+## B.39. Diagram Git Reset (gambar)
+
+## B.40. Kode : Git Log (gambar)
+
+## B.41. Mode Git Reset
+* **--soft**, memindahkan HEAD pointer, namun tidak melakukan perubahan apapun di Staging Index dan Working Directory.
+* **--mixed (default)**,memindahkan HEAD pointer, mengubah Staging Index menjadi sama seperti dengan Repository, namun tidak mengubah apapun di Working Directory.
+* **--hard**, memindahkan HEAD pointer, dan mengubah Staging Index dan Working Directory sehingga sama dengan Repository.
+
+## B.42. Kode : Git Log (gambar)
+
+## B.43. Kode : Git Reset Soft (gambar)
+
+## B.44. Rewrite Riwayat Commit
+* Jika kita melakukan reset, namun kita belum membuat commit baru
+* Kita masih bisa kembali maju lagi ke commit yang paling baru
+* Namun jika kita membuat commit baru, secara otomatis commit lama akan ditimpa oleh commit baru.
+
+## B.45. Kode : Git Reset Mixed (gambar)
+
+## B.46. Kode : Git Reset Hard (gambar)
+
+## B.47. Amend Commit 
+* Kadang saat sudah melakukan commit, mungkin ada beberapa hal yang terlupakan
+* Biasanya kita akan lakukan reet soft ke commit sebelumnya, lalu tambahkan perubahan yang terlupakan, lalu kita lakukan commit ulang
+* Hal tersebut bisa dilakukan tanpa manual melakukan reset, caranya bisa menggunakan perintah : **git commit --amend**
+* Perlu diingat, amend akan mengubah hash commit karena data perubahan yang di commit bertambah.
+
+## B.48. Versi Sebelumnya
+* Kdang kita sering mengalami masalah dengan file yang sudah kita commit ke Repository
+* Git memiliki fitur dimana kita bisa melihat versi file pada commit sebelumnya
+* Saat kita ambil versi file sebelumnya, file pada commit tersebut akan berada di Staging Index
+* Untuk melakukannya, kita bisa gunakan perintah : **git checkout hash--namafile**
+
+## B.49. Kode : Git Status (gambar)
+
+## B.50. Snapshot Sebelumnya
+* Git juga memiliki fitur seperti mesin waktu, dimana kita bisa kembali pada snapshot sebelumnya
+* Kita bisa tentukan kemana tujuan snapshot kita hanya dengan menggunakan hash commit
+* Cara jika kita ingin menuju ke snapshot tertentu, cukup gunakan perintah : **git checkout hash**
+* Jika ingin kembali ke paling awal, kita bisa gunakan perintah : **git checkout namabranch**
+
+## B.51. Git Branch
+* Materi branching akan dibahas pada course terpisah, namun secara default saat kita membuat Git Repository, maka secara otomatis Git akan membuat branch
+* Untuk melihat nama branch saat ini, kita bisa gunakan perintah : **git branch --show-current**
+
+## B.52. Kode : Git Checkout (gambar)
+
+## B.53. Kode : Kembali Ke Commit Terakhir (gambar)
+
+## B.54. Revert Commit 
+* Git memiliki fitur revert commit, yaitu fitur untuk membatalkan commit yang sudah kita lakukan dengan cara membuat commit baru yang membatalkan commit sebelumnya
+* Misal kita sudah melakukan commit data pebahan dari text Eko menjadi Eka, jika kita revert, secara otomatis akan membuat commit baru dengan melakukan perubahan dari Eka ke Eko.
+* Untuk melakukan revert commit, kita bisa gunakan perintah : **git revert hash**
+
+## B.55. Kode : Git Status (gambar)
+
+## B.56. Kode : Git Revert (gambar)
+
+## B.57. Kode : Git Log Setelah Revert (gambar)
+
+## B.58. Ignore
+* Kadang saat membuat aplikasi, tidak semua file ingin kita track di Git, contoh sperti file log, hasil kompilasi, kadang itu tidak butuh di track di Git
+* Git memiliki fitur ignore, dimana kita bisa meminta Git secara otomatis tidak men-track file di Git
+* Caranya kita bisa tambahkan file .gitignore di Repository
+* Lalu kita bisa tambahkan tiap baris di file .gitignore berisikan file atau folder yang tidak kita ingin track.
+
+## B.59. Kode : File .gitignore (gambar)
+
+## B.50. Kode : Git Status (gambar)
+
+## B.51. Blame 
+* Saat membuat kode program kadang kita ingin tahu, siapa yang menambahkan baris kode program tersebut, dan apa saja yang ditambahkan
+* Git memiliki fitur yang bernama blame, ini digunakan untuk mencari tahu, siapa yang menambah perubahan pada file dan juga untuk mengetahui commit nya
+* Caranya kita bisa gunakan perintah : **git blame namafile**
+
+## B.52. Kode : Git Blame (gambar)
+
+## B.53. Alias 
+* Git memiliki fitur yang bernama alias
+* Dengan alias, kita bisa menambah nama perintah lain untuk perintah yang sudah ada di git
+* Misal kita bisa menambah perintah co, koomit untuk nama lain dari commit misalnya.
+* Atau misal menambah alias logline untuk nama lain dari log --oneline.
+
+## B.54. Kode : Menambah Alias (gambar)
+
+## B.55. Kode : Menggunakan Alias (gambar)
+
+
